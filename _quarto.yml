@@ -1,0 +1,91 @@
+project:
+  type: "website"
+  title: ""
+  output-dir: docs
+  render:
+    - "index.qmd"
+    - "2025/*.qmd"
+    - "2025/lessons/*/*.qmd"
+  resources:
+    - "B305-report-template-kit.zip"
+    - "renv.lock"
+
+website:
+  title: "B0305 Lab Eco Gral 2025"
+  site-url: "https://ucr-ecologia.github.io/B0305-lab-eco-gral/"
+  page-navigation: true
+  reader-mode: true
+  open-graph: true
+  twitter-card: 
+    creator: "@<twitter-handle>"
+    site: "\\@<twitter-handle>"
+  favicon: "figures/icons/course_favicon.png"
+  search:
+    location: navbar
+    type: textbox
+  sidebar:
+    style: docked
+    contents:
+      - href: index.qmd
+        text: "🏠 Home"
+      - section: "2025"
+        contents:
+          - href: 2025/index.qmd
+            text: "‍🏫 Equipo docente"
+          - href: 2025/syllabus.qmd
+            text: "📑 Cronograma"
+          - href: 2025/methodology.qmd
+            text: "📚 Metodología"
+          - href: 2025/assessment.qmd
+            text: "📊 Evaluación"
+          - href: 2025/references.qmd
+            text: "📚 Referencias"
+          - section: "📚 Lecciones"
+            contents:
+              - href: 2025/lessons/intro_and_methods/page.qmd
+                text: "1. Introducción y metodología"
+              - href: 2025/lessons/r_primer/page.qmd
+                text: "2. Introducción a R y `{renv}`"
+              - href: 2025/lessons/eda/page.qmd
+                text: "3. Analisis exploratorio de datos"
+              - href: 2025/lessons/model/page.qmd
+                text: "4. Modelado en R"
+              - href: 2025/lessons/report/page.qmd
+                text: "5. Reportes con R y `{quarto}`"
+              - href: 2025/lessons/count_data/page.qmd
+                text: "6. Análisis de datos de conteo"
+              - href: 2025/lessons/design/page.qmd
+                text: "7. Diseño experimental"
+
+  navbar:
+    background: primary
+  page-footer:
+    background: light
+    left: "Copyright 2025, UCR" 
+
+bibliography: references/references.bib
+csl: references/chicago-author-date.csl
+
+format:
+  html:
+    author: Drs Gerardo Avalos y Teofil Nakov
+    author-meta: Drs Gerardo Avalos y Teofil Nakov
+    date-format: "DD MMMM YYYY"
+
+    email-obfuscation: javascript
+    link-external-newwindow: true
+    link-external-icon: true
+    link-external-filter: ^(?:http:|https:)\/\/(?:lse-dsi\.github\.io\/|localhost)
+
+    theme:
+      light: 
+        - journal
+        - css/custom.scss # I use this just to change the default colour
+    css: 
+      - css/custom_style.css
+      - css/syllabus.css
+    toc: true
+
+margin-header: |
+  ![](figures/logos/ucr.png)
+

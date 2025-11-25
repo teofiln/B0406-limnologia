@@ -1,0 +1,36 @@
+
+# Minimal .gitignore for Quarto/Markdown website
+_book/
+_output/
+_site/
+.quarto/
+docs/_build/
+node_modules/
+.vscode/
+*.epub
+*.mobi
+*.ipynb_checkpoints
+/.quarto/
+
+# Quarto cache and temp files
+.quarto/
+*_cache/
+
+# Generated figure files in source directories (not docs)
+2025/lessons/*/slides_files/
+
+# LaTeX intermediary and auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb

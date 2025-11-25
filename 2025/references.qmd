@@ -1,0 +1,39 @@
+---
+title: "Referencias - B0305 LAB ECO GRAL 2025"
+format: html
+---
+
+## Referencias
+
+Andrewartha, H. G. (1970). *Introduction to the study of animal populations* (2nd ed.). Chapman and Hall.  
+
+Begon, M., Harper, J., & Townsend, C. (2006). *Ecology: From individuals to ecosystems* (4th ed.). Blackwell.  
+
+Betts, M. G., Hadley, A. S., Frey, D. W., Frey, S. J., Gannon, D., Harris, S. H., ... & 
+Zárrate‐Charry, D. (2021). When are hypotheses useful in ecology and evolution? *Ecology and Evolution, 11*(11), 5762–5776. https://doi.org/10.1002/ece3.7472  
+
+Crawley, M. J. (2007). *The R book*. John Wiley.  
+
+Farji-Brener, A. G. (2003). Uso correcto, parcial e incorrecto de los términos "hipótesis" y "predicciones" en ecología. *Ecología Austral, 13*(2), 223–227. [📄 PDF](refs/Farji-Brenner-2003.pdf)
+
+Farji-Brener, A. G. (2004). ¿Son hipótesis las hipótesis estadísticas? *Ecología Austral, 14*(2), 201–203. [📄 PDF](refs/Farji-Brener-2004.pdf)
+
+Farji-Brener, A. G. (2009). Why are leaf-cutting ants more common in early secondary forests than in old-growth tropical forests? An evaluation of the palatable forage hypothesis. *Oikos, 118*(4), 532–540. [📄 PDF](refs/Farji-Brener-2009.pdf)
+
+Farji-Brener, A. G. (2021). The importance of hypothesis-based thinking in ecology: insights from natural history. *Austral Ecology, 46*(7), 1043–1047. [📄 PDF](refs/Farji-Brener-2021.pdf)
+
+Gotelli, N. J., & Ellison, A. M. (2004). *A primer of ecological statistics* (Vol. 1). Sinauer Associates. [📄 PDF - Cap. 4](refs/Gotelli-2004-cap-4.pdf) | [📄 PDF - Cap. 6](refs/Gotelli-2004-cap-6.pdf) 
+
+Krebs, C. J. (1999). *Ecological methodology* (2nd ed.). Benjamin Cummings. http://www.zoology.ubc.ca/~krebs/books.html  
+
+Mittelbach, G. G., & McGill, B. J. (2019). *Community ecology*. Oxford University Press.  
+
+Moreno, C. E. (2001). *Manual de métodos para medir la biodiversidad*. Universidad Veracruzana. https://www.researchgate.net/publication/304346666_Metodos_para_medir_la_biodiversidad  
+
+Quinn, G. P., & Keough, M. J. (2002). *Experimental design and data analysis for biologists*. Cambridge University Press.  
+
+Schimel, J. (2012). *Writing science: How to write papers that get cited and proposals that get funded*. Oxford University Press.  
+
+Sutherland, W. J. (Ed.). (2006). *Ecological census techniques: A handbook*. Cambridge University Press. https://www.researchgate.net/publication/273070581_Ecological_Census_Techniques_A_Handbook  
+
+Zar, J. H. (1999). *Biostatistical analysis* (4th ed.). Prentice Hall.

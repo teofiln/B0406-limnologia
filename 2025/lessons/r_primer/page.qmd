@@ -1,0 +1,18 @@
+---
+title: "Introducción a R"
+---
+
+En la primera semana, presentaremos el curso y discutiremos conceptos fundamentales sobre los métodos científicos inductivo y deductivo, definición de hipótesis y predicciones, diseño experimental y prueba de hipótesis.
+
+## 👨‍🏫 Diapositivas de la Clase
+
+Haz clic en el área de las diapositivas a continuación o haz clic [aquí](slides.qmd) para verlas en pantalla completa.
+Usa el teclado para navegar por las diapositivas.
+
+<div class="container" style="position: relative;overflow: hidden;width: 100%;min-height:600px;">
+<iframe src="slides.html" style="position=absolute;top: 0;left: 0;bottom: 0;right: 0;width: 100%;min-height:600px;"></iframe>
+</div>
+
+## 📚 Lecturas Recomendadas
+
+- Consulta el final de las diapositivas para ver la lista de referencias citadas en la clase.
